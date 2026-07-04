@@ -1,35 +1,64 @@
 
-*{
-	background-color: none !important;
-	font-family: comic-sans, cursive;
+*:not(body) {
+    background-color: transparent !important;
+    font-family: 'comic-sans', fantasy;
+    border-radius: 0 !important;
 }
 
-body, h1.shith1{
-	background-image: url('http://makeitworse.local/images/Animated-gif-stars-twinkling-in-night-sky.gif');
-	background-color: #000;
+body {
+    background-image: url('../images/Animated-gif-stars-twinkling-in-night-sky.gif');
+    background-color: #000;
 }
 
-
-table{
-	border: 4px solid #0F0;
+table.totally_excellent.wicked_cool,
+input.totally_excellent.wicked_cool,
+textarea.totally_excellent.wicked_cool {
+    border: 4px inset #0F0;
 }
 
-h1.shith1{
-	display: block;
-	color: red;
-	padding: .5em 0;
-	text-indent: 0;
-	font-size: 2em;
+h1.totally_excellent.wicked_cool {
+    display: block;
+    color: magenta;
+    padding: .5em 0;
+    margin: 0;
+    text-indent: 0;
+    font-size: 2rem;
 }
 
-h1.shith1 marquee{
-	padding: 0.5em 0;
+h1.totally_excellent marquee {
+    padding: 0.5em 0;
 }
 
-.inlineglobe{
-	display: inline-block;
-	background-image: url('http://makeitworse.local/images/globe.gif');
-	background-size: 16px 16px;
-	width: 16px;
-	height: 16px;
+.inlineglobe {
+    display: inline-block;
+    background-image: url('../images/globe.gif');
+    background-size: 16px 16px;
+    width: 16px;
+    height: 16px;
+}
+
+a, a * {
+    color: aqua;
+}
+
+a:hover, a:hover * {
+    animation: 0.5s infinite flash-yellow;
+}
+
+@keyframes flash-yellow {
+    0% {
+        color: yellow;
+    }
+
+    50% {
+        color: yellow;
+    }
+
+    51% {
+        color: transparent;
+    }
+
+    100% {
+        color: transparent;
+    }
 }
